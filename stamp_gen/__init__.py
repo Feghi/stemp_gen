@@ -1,0 +1,2 @@
+"""Stamp dataset pipeline package."""
+
